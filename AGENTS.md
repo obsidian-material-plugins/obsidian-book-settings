@@ -15,7 +15,8 @@ error while valid books remain usable. Never normalize an unsafe expansion to
 another name or silently treat an invalid detected pattern as an index choice.
 Keep fixtures portable and tests standalone; never require sibling checkouts.
 Run npm ci, npm run check, npm run build, and whitespace checks before publication.
-This is a local unpublished project. Do not initialize Git, create remotes, push, or release without user authorization.
+Preserve the published Community Directory mapping. Obtain user authorization
+before changing a remote, pushing, or releasing.
 
 Book health calculations live in `src/book-health.ts` and remain usable
 standalone. Optional API v1 `bookHealth: 1` exposes copied read-only diagnostics;

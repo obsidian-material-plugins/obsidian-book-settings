@@ -2,14 +2,14 @@
 
 Choose book appearance and shared settings-note filenames, with optional coordinator integration.
 
-This is an unreleased local implementation. It has no Community Directory entry or published release yet.
+Available for desktop Obsidian 1.13.0 and later. See the
+[Community Directory listing](https://community.obsidian.md/plugins/book-workspace).
 
 Formerly called Book Workspace. Book Settings owns book appearance and shared
 settings-note filenames; Quartz Workspace Sync provides optional discovery,
 monitoring and coordination. The source/package name is `obsidian-book-settings`.
 The existing plugin ID and installation folder remain `book-workspace`, so this
-name change does not move saved settings or require a data migration. The source
-repository is prepared separately from this unreleased development build.
+name change does not move saved settings or require a data migration.
 
 It works independently and may negotiate companion-integration/v1 with Quartz Workspace Sync.
 The coordinator must support that API before both plugins can run together; incompatible enabled coordinators pause this plugin.
@@ -37,7 +37,7 @@ the exact problem while other books remain available.
 Requires Node 22.15 or newer. Run npm ci, npm run check, and npm run build. Install development assets main.js, manifest.json, and styles.css into a disposable vault under the book-workspace plugin folder. No coordinator or sibling checkout is required for tests.
 
 The native UI package is bundled independently; users do not install another UI
-plugin. This unpublished build pins `@obsidian-material-plugins/obsidian-ui`
+plugin. It pins `@obsidian-material-plugins/obsidian-ui`
 0.1.1-preview.4 through a reviewed archive in `vendor/`, with its licence and
 source/file hashes in `obsidian-ui-provenance.json`. No sibling checkout is
 required. Edit `src/styles.css`; building assembles the package stylesheet and
