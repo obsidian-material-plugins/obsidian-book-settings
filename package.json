@@ -1,0 +1,50 @@
+{
+	"name": "obsidian-book-settings",
+	"version": "0.1.0",
+	"description": "Choose book appearance and shared settings-note filenames, with optional coordinator integration.",
+	"main": "main.js",
+	"type": "module",
+	"license": "0BSD",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/obsidian-material-plugins/obsidian-book-settings.git"
+	},
+	"homepage": "https://github.com/obsidian-material-plugins/obsidian-book-settings",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "npm run typecheck && node esbuild.config.mjs production",
+		"bundle": "node esbuild.config.mjs production",
+		"typecheck": "tsc --noEmit --skipLibCheck",
+		"lint": "eslint src tests scripts --max-warnings=0",
+		"format": "prettier . --check",
+		"format:write": "prettier . --write",
+		"test": "node --import tsx --test tests/*.test.ts",
+		"check": "npm run format && npm run typecheck && npm run lint && npm test",
+		"check:standalone": "node scripts/check-standalone.mjs",
+		"version": "node version-bump.mjs && git add manifest.json versions.json"
+	},
+	"engines": {
+		"node": ">=22.15.0",
+		"npm": ">=10.9.2"
+	},
+	"pluginContracts": {
+		"settings-note-convention": 1,
+		"book-appearance": 2,
+		"companion-integration": 1
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.39.4",
+		"@obsidian-material-plugins/obsidian-ui": "file:vendor/obsidian-material-plugins-obsidian-ui-0.1.1-preview.4.tgz",
+		"@types/node": "^24.10.0",
+		"esbuild": "^0.25.5",
+		"eslint": "^9.39.4",
+		"eslint-config-prettier": "^10.1.8",
+		"eslint-plugin-obsidianmd": "^0.4.0",
+		"globals": "^17.6.0",
+		"obsidian": "latest",
+		"prettier": "^3.6.2",
+		"tsx": "^4.20.6",
+		"typescript": "^5.9.3",
+		"typescript-eslint": "^8.59.1"
+	}
+}

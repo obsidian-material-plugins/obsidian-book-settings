@@ -1,0 +1,431 @@
+/* node_modules/@obsidian-material-plugins/obsidian-ui/styles.css */
+.material-plugins-ui-0-1-1-preview-4 {
+  --material-plugins-space: var(--size-4-2, 8px);
+  color: var(--text-normal);
+  font-family: var(--font-interface);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-introduction,
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-section-description {
+  color: var(--text-muted);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-context {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--material-plugins-space) / 2);
+  margin-top: var(--material-plugins-space);
+  font-size: var(--font-ui-smaller);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-error {
+  color: var(--text-error);
+  margin-top: var(--material-plugins-space);
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-error[hidden] {
+  display: none;
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-context[hidden] {
+  display: none;
+}
+.material-plugins-ui-0-1-1-preview-4.setting-item,
+.material-plugins-ui-0-1-1-preview-4 .setting-item {
+  flex-wrap: wrap;
+  gap: var(--material-plugins-space);
+}
+.material-plugins-ui-0-1-1-preview-4 .setting-item-info {
+  flex: 1 1 14rem;
+  min-width: 0;
+  max-block-size: max-content;
+}
+.material-plugins-ui-0-1-1-preview-4 .setting-item-control {
+  flex-wrap: wrap;
+  max-width: 100%;
+}
+.material-plugins-ui-0-1-1-preview-4 input[type=text],
+.material-plugins-ui-0-1-1-preview-4 select {
+  max-width: 100%;
+}
+.material-plugins-ui-0-1-1-preview-4 .material-plugins-context span {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 500px) {
+  .material-plugins-ui-0-1-1-preview-4 .setting-item,
+  .material-plugins-ui-0-1-1-preview-4.setting-item {
+    flex-wrap: wrap;
+    gap: var(--material-plugins-space);
+  }
+}
+
+/* src/styles.css */
+.book-workspace-integration-card {
+  margin: 0.75rem 0;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+}
+.book-workspace-card-heading,
+.book-workspace-check,
+.book-workspace-health-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.8rem;
+}
+.book-workspace-card-ok {
+  border-inline-start: 3px solid var(--color-green);
+}
+.book-workspace-card-error {
+  border-inline-start: 3px solid var(--color-red);
+}
+.book-workspace-card-warning {
+  border-inline-start: 3px solid var(--color-orange);
+}
+.book-workspace-status-ok,
+.book-workspace-check-ok .book-workspace-check-state,
+.book-workspace-health-ok .book-workspace-check-state {
+  color: var(--color-green);
+}
+.book-workspace-status-error,
+.book-workspace-check-error .book-workspace-check-state,
+.book-workspace-health-error .book-workspace-check-state {
+  color: var(--color-red);
+}
+.book-workspace-status-warning,
+.book-workspace-health-warning .book-workspace-check-state {
+  color: var(--color-orange);
+}
+.book-workspace-note-conventions {
+  display: grid;
+  gap: 0.5rem;
+  width: 100%;
+}
+.book-workspace-note-conventions .setting-item[hidden] {
+  display: none;
+}
+.book-workspace-note-conventions pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.book-workspace-convention-summary {
+  display: grid;
+  gap: 0.25rem;
+  margin-block-end: 0.5rem;
+  padding: 0.65rem 0.75rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: var(--background-primary-alt);
+}
+.book-workspace-convention-row {
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+}
+.book-workspace-convention-row .setting-item-info {
+  flex: 1 1 15rem;
+}
+.book-workspace-convention-row .setting-item-control {
+  flex: 1 1 16rem;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+.book-workspace-refresh-slot {
+  min-width: 8.5rem;
+  text-align: right;
+}
+.book-workspace-note-conventions .setting-item-control input.book-workspace-filename-invalid {
+  border-color: var(--text-error);
+  box-shadow: 0 0 0 1px var(--text-error);
+}
+.book-workspace-collision-paths {
+  margin-block: 0.4rem;
+  padding-inline-start: 1.4rem;
+  word-break: break-word;
+}
+.book-workspace-summary {
+  margin-block: 0.75rem;
+  font-weight: var(--font-semibold);
+}
+.book-workspace-plugin-meta {
+  color: var(--text-muted);
+  font-size: var(--font-ui-smaller);
+}
+.book-workspace-integration-card details {
+  margin-block-start: 0.75rem;
+}
+.book-workspace-integration-card summary {
+  cursor: pointer;
+  color: var(--text-muted);
+}
+.book-workspace-check,
+.book-workspace-health-row {
+  justify-content: flex-start;
+  margin-block: 0.55rem;
+  padding: 0.55rem 0.65rem;
+  border-radius: var(--radius-s);
+  background: var(--background-primary-alt);
+}
+.book-workspace-check-state {
+  min-width: 6.5rem;
+  font-weight: var(--font-semibold);
+}
+.book-workspace-check-values {
+  display: grid;
+  min-width: 0;
+  gap: 0.2rem;
+}
+.book-workspace-check-values code,
+.book-workspace-watch-card code {
+  display: block;
+  overflow-wrap: anywhere;
+}
+.book-workspace-health-section,
+.book-workspace-watch-card {
+  margin-block: 0.8rem;
+}
+.book-workspace-watch-card {
+  padding: 0.75rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+}
+.book-workspace-watch-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  justify-content: flex-end;
+}
+.book-workspace-watch-editor .book-workspace-card-heading button.book-workspace-remove-button,
+.book-workspace-integration-card .book-workspace-watch-actions button.book-workspace-remove-button {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
+  color: var(--text-error);
+}
+.book-workspace-watch-editor {
+  margin-block: 0.75rem;
+  padding: 0.75rem;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: var(--background-secondary);
+}
+.book-workspace-check-description,
+.book-workspace-target-description,
+.book-workspace-empty-state {
+  color: var(--text-muted);
+}
+.book-workspace-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-block-start: 0.75rem;
+  padding-block-start: 0.75rem;
+  border-block-start: 1px solid var(--background-modifier-border);
+}
+.book-workspace-target-description {
+  flex: 1 1 18rem;
+}
+.book-workspace-setting-focus {
+  animation: book-workspace-setting-focus 2.5s ease-out;
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 3px;
+}
+.book-workspace-settings-return-slip {
+  position: fixed;
+  z-index: 10000;
+  top: 0.55rem;
+  left: 0.55rem;
+  padding: 0.45rem 0.7rem;
+  border: 1px solid var(--interactive-accent);
+  border-radius: var(--radius-s);
+  background: var(--interactive-accent);
+  box-shadow: var(--shadow-s);
+  color: var(--text-on-accent);
+  font-weight: var(--font-semibold);
+}
+.book-workspace-settings-return-slip:hover,
+.book-workspace-settings-return-slip:focus-visible {
+  background: var(--interactive-accent-hover);
+  color: var(--text-on-accent);
+}
+@keyframes book-workspace-setting-focus {
+  0%, 65% {
+    background: color-mix(in srgb, var(--interactive-accent) 18%, transparent);
+  }
+  100% {
+    background: transparent;
+  }
+}
+.book-workspace-integration-card h3,
+.book-workspace-integration-card h4,
+.book-workspace-integration-card p {
+  margin-block: 0 0.4rem;
+}
+.book-workspace-integration-card ul {
+  margin-block-end: 0;
+}
+.book-workspace-core-conflict {
+  padding: 0.75rem;
+  border-inline-start: 3px solid var(--color-orange);
+  background: var(--background-secondary);
+}
+.book-workspace-panel-preview,
+.book-workspace-status,
+.book-workspace-tab-icon,
+.book-workspace-folder-icon,
+.book-workspace-icon-suggestion {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+.book-workspace-panel-preview {
+  margin: 0.75rem 0;
+  padding: 0.65rem 0.8rem;
+  border: 1px solid color-mix(in srgb, var(--book-workspace-accent) 65%, transparent);
+  border-radius: var(--radius-s);
+  box-shadow: inset 3px 0 var(--book-workspace-accent);
+}
+.book-workspace-status {
+  cursor: pointer;
+  color: color-mix(in srgb, var(--book-workspace-accent) 70%, var(--text-normal));
+}
+.book-workspace-status-icon,
+.book-workspace-tab-icon,
+.book-workspace-folder-icon,
+.book-workspace-icon-suggestion-glyph {
+  display: inline-flex;
+}
+.book-workspace-status-icon svg,
+.book-workspace-tab-icon svg,
+.book-workspace-folder-icon svg,
+.book-workspace-icon-suggestion-glyph svg {
+  width: 0.95em;
+  height: 0.95em;
+}
+.workspace-tab-header.book-workspace-tab {
+  box-shadow: inset 0 -2px var(--book-workspace-accent);
+}
+.workspace-tabs .workspace-tab-header.book-workspace-tab[data-root-book] .workspace-tab-header-inner-title,
+.workspace-tabs .workspace-tab-header.book-workspace-tab[data-root-book] .book-workspace-tab-icon {
+  color: var(--book-workspace-accent);
+}
+.book-workspace-tab-icon {
+  flex: 0 0 auto;
+  cursor: pointer;
+}
+.book-workspace-status:focus-visible,
+.book-workspace-tab-icon:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-s);
+}
+.workspace-leaf-content[data-type=file-explorer] .nav-folder-title.book-workspace-folder,
+.workspace-leaf-content[data-type=file-explorer] .nav-folder-title.book-workspace-folder .nav-folder-title-content,
+.workspace-leaf-content[data-type=file-explorer] .nav-folder-title.book-workspace-folder .book-workspace-folder-icon {
+  color: var(--book-workspace-accent);
+}
+.book-workspace-folder-icon {
+  margin-inline-end: 0.3rem;
+  vertical-align: text-bottom;
+}
+.book-workspace-icon-suggestion {
+  width: 100%;
+  min-height: 1.75rem;
+}
+.book-workspace-icon-suggestion-glyph {
+  width: 1.4rem;
+  justify-content: center;
+}
+.book-workspace-property-order-controls {
+  display: inline-flex;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+}
+.book-workspace-property-order-controls > button {
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.book-workspace-property-order-controls > button + button {
+  border-inline-start: 1px solid var(--background-modifier-border);
+}
+.book-workspace-property-order-controls:focus-visible,
+.book-workspace-property-order-controls > button:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: -2px;
+}
+.modal.book-workspace-compatible-discovery {
+  width: min(900px, 95vw);
+}
+.book-workspace-compatible-cards {
+  max-height: 50vh;
+  overflow-y: auto;
+  padding: 2px;
+}
+.book-workspace-compatible-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  margin-block: var(--size-4-3);
+  padding: var(--size-4-3);
+}
+.book-workspace-compatible-card:focus-visible {
+  outline: 2px solid var(--interactive-accent);
+  outline-offset: -2px;
+}
+.book-workspace-compatible-card pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.book-workspace-managed-boundary {
+  display: flex;
+  width: 100%;
+  box-sizing: border-box;
+  align-items: center;
+  gap: var(--size-4-2);
+  color: var(--text-muted);
+  font: var(--font-ui-small) var(--font-interface);
+  padding-block: var(--size-4-2);
+  white-space: normal;
+}
+.book-workspace-managed-boundary::after {
+  content: "";
+  flex: 1;
+  border-block-start: 1px solid var(--background-modifier-border);
+}
+.book-workspace-managed-arrow {
+  order: 2;
+}
+.book-workspace-managed-feedback {
+  color: var(--text-muted);
+  font: var(--font-ui-smaller) var(--font-interface);
+  white-space: normal;
+  padding-block: var(--size-4-1);
+}
+@media (forced-colors: active) {
+  .book-workspace-managed-boundary,
+  .book-workspace-managed-feedback {
+    color: CanvasText;
+  }
+  .book-workspace-managed-boundary::after {
+    border-color: CanvasText;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .book-workspace-setting-focus {
+    animation: none;
+  }
+}
+.modal.book-workspace-convention-editor-0-1-1-preview-2 {
+  width: min(52rem, 95vw);
+}
+.book-workspace-convention-editor-0-1-1-preview-2 .modal-content {
+  max-height: 75vh;
+  overflow-y: auto;
+}
+.material-plugins-ui-0-1-1-preview-2 .book-workspace-convention-host {
+  display: block;
+}
+.material-plugins-ui-0-1-1-preview-2 .book-workspace-convention-host > .setting-item-info {
+  margin-inline-end: 0;
+}

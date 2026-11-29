@@ -1,0 +1,10 @@
+{
+	"id": "book-workspace",
+	"name": "Book Settings",
+	"version": "0.1.0",
+	"minAppVersion": "1.13.0",
+	"description": "Choose book appearance and shared settings-note filenames, with optional coordinator integration.",
+	"author": "Material Plugins",
+	"authorUrl": "https://github.com/obsidian-material-plugins",
+	"isDesktopOnly": true
+}
